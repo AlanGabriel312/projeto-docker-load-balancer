@@ -2,6 +2,8 @@
 
 Este projeto implementa uma aplicação Node.js para cadastro de usuários com persistência em um banco de dados MongoDB. A arquitetura foi desenhada utilizando Docker Compose para criar uma rede isolada contendo múltiplas instâncias da API gerenciadas por um balanceador de carga Nginx.
 
+Este projeto foi desenvolvido no curso de Docker do TechEduca. Youtube: @TechEducaBr
+
 ## Arquitetura do Sistema
 
 *   **Nginx (Porta 80):** Atua como o ponto de entrada único do sistema, distribuindo as requisições recebidas (Load Balancing) entre os nós da aplicação Node.js.
